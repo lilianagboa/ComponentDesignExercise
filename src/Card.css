@@ -1,0 +1,17 @@
+.card { 
+    border: 5px double #ccc; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    margin: auto;
+    padding: 10px; 
+}
+
+li { 
+    list-style-type: none; 
+    border: 3px solid #ccc;
+    background-color: black;
+    color: white; 
+    padding: 10px;
+    margin: 10px; 
+    font-size: 20px;
+}
